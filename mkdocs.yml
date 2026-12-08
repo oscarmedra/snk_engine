@@ -40,6 +40,7 @@ nav:
   - Le moteur: moteur.md
   - Crédits et licences: credits.md
   - Le projet:
+      - Spécification du projet: projet/specification.md
       - Notes de recherche: projet/recherche.md
       - Ressources: projet/sources.md
       - Premier texte: projet/texte_01.md
